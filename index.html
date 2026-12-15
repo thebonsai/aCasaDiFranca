@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>A Casa di Franca – B&B vicino a ospedale, tribunale e centro</title>
+<meta name="description" content="A Casa di Franca è un B&B elegante e tranquillo, vicino a ospedale, tribunale, centro città e sedi universitarie. Camere curate per soggiorni di lavoro e di relax." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400;1,500;1,600&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<a class="skip" href="#bnb">Vai ai contenuti</a>
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="#home"><span id="logo-slot"></span><span>A Casa di Franca</span></a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Apri menu"><i></i><i></i><i></i></button>
+    <nav id="menu" aria-label="Principale">
+      <a href="#home">Home</a><a href="#bnb">Il B&amp;B</a><a href="#camere">Le camere</a><a href="#contatti">Contatti</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="home" aria-label="Benvenuto"></section>
+
+  <section id="bnb" class="about">
+    <div class="wrap about-grid">
+      <div id="about-slot"></div>
+      <div>
+        <h2>Un luogo dove sentirsi a casa</h2>
+        <span class="rule" aria-hidden="true"></span>
+        <p>A Casa di Franca è un B&amp;B pensato per offrire un soggiorno piacevole, rilassante e confortevole. La struttura si trova in zona residenziale in posizione strategica, vicino all’ospedale e al tribunale, a due passi dal centro città e dalle sedi universitarie, con facilità di parcheggio esterno.</p>
+        <p>Le camere, eleganti e ordinate, arredate con mobili d'epoca, sono ideali sia per soggiorni di lavoro che per momenti di relax. Si trovano al secondo piano raggiungibile con ascensore e sono dotate di aria condizionata e riscaldamento.</p>
+        <p>E' inoltre presente un'area ristoro comune a entrambe le camere ove troverete frigorifero, bollitore, macchina per caffè.</p>
+        <p>Wi-fi gratuito incluso.</p>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="camere" class="rooms">
+    <div class="wrap">
+      <header class="rooms-head">
+        <h2>Le nostre camere</h2>
+        <p>Spazi pensati per accoglierti e farti sentire a casa.</p>
+      </header>
+      <div id="rooms-list"></div>
+    </div>
+  </section>
+</main>
+
+<footer id="contatti" class="footer">
+  <div class="wrap">
+    <p class="f-name">A Casa di Franca</p>
+    <p>Email: <a id="f-email" href="#"></a></p>
+    <p>CIN: <span id="f-cin"></span></p>
+    <p class="copy">© <span id="f-year"></span> A Casa di Franca. Tutti i diritti riservati.</p>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
