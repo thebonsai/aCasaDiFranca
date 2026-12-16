@@ -1,0 +1,20 @@
+A CASA DI FRANCA – sito statico (HTML + CSS + JS)
+Apri il file index.html con un doppio clic. Nessuna installazione.
+
+FOTO (cartella images/, nomi esatti, formato JPG):
+  hero/hero-1.jpg, hero-2.jpg, hero-3.jpg
+  about/about-placeholder.jpg
+  rooms/rosemary/rosemary-1.jpg, rosemary-2.jpg
+  rooms/blumarine/blumarine-1.jpg, blumarine-2.jpg
+Finché mancano, compare un riquadro con il percorso del file da inserire.
+
+LOGO: sostituisci images/logo/logo-placeholder.png
+EMAIL e CIN: apri js/data.js e modifica INSERIRE_EMAIL e INSERIRE_CIN
+CAMERE: sempre in js/data.js, aggiungi un oggetto all'elenco ROOMS.
+Per più foto in una camera aggiungi i percorsi in "images".
+
+PAGINE DELLE CAMERE (camera.html, una per camera, create da sole da js/data.js)
+- Foto in cima: images/rooms/<camera>/<camera>-1.jpg (oppure il campo heroImage)
+- Servizi: elenco "amenities" della camera in js/data.js (una riga = un servizio)
+- Orario di rilascio: SITE.checkout in js/data.js (campo "checkout" nella camera per un orario diverso)
+- Regole: elenco SITE.rules in js/data.js (una riga = una regola; "extraRules" per regole di una sola camera)
