@@ -36,7 +36,7 @@ if (!room) {
   const desc = el("p", "lead"); desc.textContent = room.description;
   const blocks = [desc];
   if (room.amenities && room.amenities.length) blocks.push(bulletList("amenities", room.amenities));
-  const first = section("", "Servizi della camera", blocks);
+  const first = section("", "", blocks);
   first.id = "servizi"; page.appendChild(first);
 
   // Orario in cui la camera deve essere sgombra
