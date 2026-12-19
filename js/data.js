@@ -19,9 +19,9 @@ const SITE = {
     "Al momento dell’arrivo degli ospiti, viene fatto il check in e deve essere saldato il costo del pernottamento, oltre alla tassa di soggiorno che corrisponde a 2€ a persona al giorno (esenti under 12 e studenti), fino ad un massimo di 5 giorni.",
     "L'orario di arrivo è previsto dalle 14 alle 20. Per gli ospiti che dovessero arrivare prima delle ore 14 è sempre possibile lasciare i bagagli presso la struttura, in luogo custodito, fino alla consegna delle camere.",
     "La partenza deve essere effettuata entro le 10:30 per consentire la preparazione della camera per i prossimi ospiti.",
-    "Gli eventuali danni arrecati dagli ospiti dovranno essere comunicati tempestivamente alla struttura. Tali danni saranno posti a carico degli ospiti stessi, così come eventuali ammanchi rispetto alla dotazione fornita dalla struttura, con addebito dei relativi costi.",
-    "Gli ospiti sono pregati di segnalare eventuali intolleranze o allergie alimentari alla struttura almeno con un giorno di anticipo rispetto all’arrivo.",
-    "Per consentire le pulizie quotidiane sarà necessario lasciare le camere libere entro le 10. Oltre quell'orario non saranno più effettuate le pulizie."
+    "Gli eventuali danni arrecati dagli ospiti dovranno essere comunicati tempestivamente. Tali danni saranno posti a carico degli ospiti stessi, così come eventuali ammanchi rispetto alla dotazione fornita dalla struttura, con addebito dei relativi costi.",
+    "Gli ospiti sono pregati di segnalare eventuali intolleranze o allergie alimentari almeno con un giorno di anticipo rispetto all’arrivo.",
+    "Per consentire le pulizie quotidiane sarà necessario lasciare le camere libere entro le 10."
   ]
 };
 
