@@ -39,7 +39,7 @@ const ROOMS = [
     id: "skyblue",
     name: "Skyblue",
     type: "Camera singola",
-    description: "Comfortevole camera singola, luminosa e ideale per un soggiorno tranquillo. Wi-fi gratuito, aria condizionata, bagno privato.",
+    description: "Confortevole camera singola, luminosa e ideale per un soggiorno tranquillo. Wi-fi gratuito, aria condizionata, bagno privato.",
     images: ["images/rooms/skyblue/skyblue-1.jpg", "images/rooms/skyblue/skyblue-2.jpg"],
   }
 ];
